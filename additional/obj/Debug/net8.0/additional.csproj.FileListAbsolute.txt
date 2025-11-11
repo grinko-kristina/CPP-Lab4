@@ -1,0 +1,14 @@
+C:\Users\romas\5 sem\crossplatform\kris\additional\bin\Debug\net8.0\additional.exe
+C:\Users\romas\5 sem\crossplatform\kris\additional\bin\Debug\net8.0\additional.deps.json
+C:\Users\romas\5 sem\crossplatform\kris\additional\bin\Debug\net8.0\additional.runtimeconfig.json
+C:\Users\romas\5 sem\crossplatform\kris\additional\bin\Debug\net8.0\additional.dll
+C:\Users\romas\5 sem\crossplatform\kris\additional\bin\Debug\net8.0\additional.pdb
+C:\Users\romas\5 sem\crossplatform\kris\additional\obj\Debug\net8.0\additional.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\romas\5 sem\crossplatform\kris\additional\obj\Debug\net8.0\additional.AssemblyInfoInputs.cache
+C:\Users\romas\5 sem\crossplatform\kris\additional\obj\Debug\net8.0\additional.AssemblyInfo.cs
+C:\Users\romas\5 sem\crossplatform\kris\additional\obj\Debug\net8.0\additional.csproj.CoreCompileInputs.cache
+C:\Users\romas\5 sem\crossplatform\kris\additional\obj\Debug\net8.0\additional.dll
+C:\Users\romas\5 sem\crossplatform\kris\additional\obj\Debug\net8.0\refint\additional.dll
+C:\Users\romas\5 sem\crossplatform\kris\additional\obj\Debug\net8.0\additional.pdb
+C:\Users\romas\5 sem\crossplatform\kris\additional\obj\Debug\net8.0\additional.genruntimeconfig.cache
+C:\Users\romas\5 sem\crossplatform\kris\additional\obj\Debug\net8.0\ref\additional.dll
